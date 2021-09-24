@@ -1,0 +1,3 @@
+# Welcome to the input_benchmark wiki!
+
+Testing GitHub wiki setup...
